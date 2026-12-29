@@ -1,0 +1,15 @@
+{
+  "name": "Desene dublate",
+  "version": "1.0.0",
+  "description": "Scraper personalizat pentru Nuvio",
+  "author": "Rino",
+  "scrapers": [
+    {
+      "id": "https://desenefaine.com/",
+      "name": "Desene dublate",
+      "version": "1.0.0",
+      "supportedTypes": ["movie", "tv"],
+      "filename": "scraper.js"
+    }
+  ]
+}
